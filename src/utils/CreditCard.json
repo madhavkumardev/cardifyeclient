@@ -1,0 +1,147 @@
+{
+  "bank": "HDFC Bank",
+  "credit_cards": [
+    {
+      "id": "regalia_gold",
+      "name": "Regalia Gold",
+      "joining_fee": "Rs. 2,500 + Taxes",
+      "annual_fee": "Rs. 2,500 + Taxes",
+      "renewal_waiver": "On spends of Rs. 3 Lac",
+      "image": "regalia-gold.jpg",
+      "video": "https://youtube.com/embed/regalia",
+      "apply_now_link": "https://example.com/apply/regalia-gold",
+      "key_benefits": [
+        {
+          "type": "Reward Points",
+          "details": "4 RP on every Rs. 150 spent"
+        },
+        {
+          "type": "Dining",
+          "details": "Buy 1 Get 1 Free on weekend tickets via BookMyShow"
+        },
+        {
+          "type": "Lounge Access",
+          "details": "2 Complimentary Domestic Lounge Access/Quarter"
+        }
+      ],
+      "eligibility": {
+        "salary_required": "Rs. 40,000/month (net)",
+        "cibil_required": "750+",
+        "itr_required": "Last 1 Year ITR Required",
+        "living_at_current_residence": "6 months",
+        "same_as_permanent_address": "No"
+      },
+      "details": {
+        "welcome_benefits": [
+          "Swiggy One & Times Prime memberships",
+          "500 CashPoints on joining"
+        ],
+        "reward_structure": [
+          "4 Reward Points on every Rs. 150",
+          "10X Rewards on SmartBuy bookings",
+          "5X on weekend dining"
+        ],
+        "travel_benefits": [
+          "2 complimentary lounge access per quarter",
+          "Up to 20% off at partner restaurants"
+        ],
+        "offers": [
+          "Spends-based vouchers: Marriott, Barbeque Nation"
+        ],
+        "notes": "Reward Points are redeemable against flights/hotels on SmartBuy platform."
+      }
+    },
+    {
+      "id": "infinia_metal",
+      "name": "Infinia Metal",
+      "joining_fee": "Rs. 12,500 + Taxes",
+      "annual_fee": "Rs. 12,500 + Taxes",
+      "renewal_waiver": "On spends of Rs. 10 Lac",
+      "image": "infinia-metal.jpg",
+      "video": "https://youtube.com/embed/infinia",
+      "apply_now_link": "https://example.com/apply/infinia-metal",
+      "key_benefits": [
+        {
+          "type": "Reward Points",
+          "details": "5 RP per Rs. 150 spent"
+        },
+        {
+          "type": "Lounge Access",
+          "details": "Unlimited international & domestic lounge access"
+        },
+        {
+          "type": "Golf",
+          "details": "Complimentary Golf games worldwide"
+        }
+      ],
+      "eligibility": {
+        "salary_required": "Rs. 1,50,000/month",
+        "cibil_required": "780+",
+        "itr_required": "Last 2 Years ITR Required",
+        "living_at_current_residence": "12 months",
+        "same_as_permanent_address": "Yes"
+      },
+      "details": {
+        "welcome_benefits": [
+          "Club Marriott Membership",
+          "1+1 buffet at ITC Hotels"
+        ],
+        "reward_structure": [
+          "5 Reward Points per Rs. 150",
+          "10X Rewards on flights/hotels via SmartBuy"
+        ],
+        "travel_benefits": [
+          "Unlimited global lounge access",
+          "Complimentary Golf games"
+        ],
+        "offers": [
+          "Stay 3 nights, pay for 2 at selected hotels"
+        ],
+        "notes": "Ideal for high spenders with travel benefits."
+      }
+    },
+    {
+      "id": "swiggy_credit",
+      "name": "Swiggy HDFC Bank Credit Card",
+      "joining_fee": "Rs. 500 + Taxes",
+      "annual_fee": "Rs. 500 + Taxes",
+      "renewal_waiver": "On spends of Rs. 50K",
+      "image": "swiggy-card.jpg",
+      "video": "",
+      "apply_now_link": "https://example.com/apply/swiggy-card",
+      "key_benefits": [
+        {
+          "type": "Cashback",
+          "details": "10% Cashback on Swiggy"
+        },
+        {
+          "type": "Cashback",
+          "details": "5% Cashback on online spends"
+        },
+        {
+          "type": "Welcome Benefit",
+          "details": "3-month Swiggy One Membership"
+        }
+      ],
+      "eligibility": {
+        "salary_required": "Rs. 25,000/month",
+        "cibil_required": "720+",
+        "itr_required": "No",
+        "living_at_current_residence": "3 months",
+        "same_as_permanent_address": "No"
+      },
+      "details": {
+        "welcome_benefits": [
+          "3-month Swiggy One Membership"
+        ],
+        "reward_structure": [
+          "10% Cashback on Swiggy spends",
+          "5% Cashback on online shopping"
+        ],
+        "travel_benefits": [],
+        "offers": [],
+        "notes": "Simple card for frequent Swiggy users and online shoppers."
+      }
+    }
+  ]
+}
